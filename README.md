@@ -6,6 +6,8 @@ A new Flutter project.
 
 1.เปิด terminal
 
-2.flutter pub get
+2.สร้างไฟล์ .env ขึ้นมาใน folder asset
 
-3..flutter run (รันผ่าน Chrome)
+3.flutter pub get
+
+4.flutter run (รันผ่าน Chrome)
